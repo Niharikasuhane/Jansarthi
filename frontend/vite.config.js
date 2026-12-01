@@ -5,7 +5,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/Jansarthi/',
+  base: process.env.GITHUB_ACTIONS ? '/Jansarthi/' : '/',
 
   plugins: [
     react(),
