@@ -8,7 +8,9 @@
   }
 
   body {
-    font-family: "Instrument Sans", "Noto Sans Devanagari", sans-serif;
+    font-family: "Inter", "Noto Sans Devanagari", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 }
 
